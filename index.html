@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>個人作品集</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<button id="topBtn">↑</button>
+<script>
+    const topBtn = document.getElementById("topBtn");
+
+    // 滾動時判斷要不要顯示按鈕
+    window.onscroll = function () {
+        if (document.documentElement.scrollTop > 300) {
+            topBtn.style.display = "block";
+        } else {
+            topBtn.style.display = "none";
+        }
+    };
+
+    // 點擊回到最上方
+    topBtn.onclick = function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+</script>
+
+
+<body>
+
+    <!-- 個人介紹 -->
+    <div class="profile">
+        <img src="photo.jpg" alt="個人照片">
+        <h1>楊郁苹</h1>
+        <p>｜銘傳大學商業設計系｜</p>
+        <div class="social">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-line"></i>
+        <i class="fa-solid fa-phone"></i>
+</div>
+
+    </div>
+
+    <!-- 作品集 -->
+    <div class="works">
+        <h2>Portfolio</h2>
+
+        <div class="grid">
+            <div class="work-item">
+    <img src="work1.jpg" alt="作品1">
+
+    <div class="overlay">
+        <p>聖誕卡片｜孔版印刷 2024</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work2.jpg" alt="作品2">
+
+    <div class="overlay">
+        <p>插畫｜Procreate 2025</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work3.jpg" alt="作品3">
+
+    <div class="overlay">
+        <p>杯蓋動物園｜編排設計 2024</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work4.jpg" alt="作品4">
+
+    <div class="overlay">
+        <p>樂器知識講座海報｜海報 2024</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work5.jpg" alt="作品5">
+
+    <div class="overlay">
+        <p>胖酵酵麵包店｜CIS設計 2025</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work6.jpg" alt="作品6">
+
+    <div class="overlay">
+        <p>Pengsoo肖像｜油畫 2025</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work7.jpg" alt="作品7">
+
+    <div class="overlay">
+        <p>芳草密境水苔球DIY包裝｜包裝設計 2025</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work8.jpg" alt="作品8">
+
+    <div class="overlay">
+        <p>碳排放宣傳海報｜2025</p>
+    </div>
+</div>
+
+            <div class="work-item">
+    <img src="work9.jpg" alt="作品9">
+
+    <div class="overlay">
+        <p>記憶與味來｜明星花露水書籍設計 小組 2025</p>
+    </div>
+</div>
+
+        </div>
+    </div>
+
+</body>
+</html>
